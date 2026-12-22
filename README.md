@@ -9,6 +9,17 @@ sensors and non-contact distance measurement systems.
 It covers sensor selection, communication interfaces,
 integration considerations and industrial applications.
 
+## Engineering guides
+
+- [Laser distance sensor selection guide](guides/Sensor-Selection-Guide.md)
+- [RS485 laser distance sensor integration](guides/RS485-Laser-Distance-Sensor.md)
+- [Industrial laser range sensor installation](guides/Industrial-Laser-Range-Sensor.md)
+- [Green laser distance sensors for alignment](guides/Green-Laser-Distance-Sensor.md)
+- [Long-range laser rangefinder module selection](guides/Long-Range-Laser-Rangefinder.md)
+- [Phase shift vs pulsed time of flight](guides/Phase-Shift-vs-ToF.md)
+- [Laser distance sensor application test plans](guides/Laser-Sensor-Applications.md)
+- [Meskernel product datasheets and revision checks](guides/Product-Datasheets.md)
+
 ## About Meskernel
 
 Meskernel develops laser measurement solutions, including
