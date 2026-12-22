@@ -18,6 +18,15 @@ rangefinder modules and LiDAR systems.
 Explore our [laser distance sensors](https://lasersensor.net/)
 for industrial automation, robotics and embedded systems.
 
+## LDL-T integration resources
+
+| Integration | Product and specifications | Check before ordering |
+| --- | --- | --- |
+| Microcontroller, PC or serial PLC | [LDL-T laser distance measuring sensor](https://lasersensor.net/en/product/ldl-t-laser-distance-measuring-sensor/?utm_source=github&utm_medium=referral&utm_campaign=ldlt_integration) | Specify TTL, RS232 or RS485 and request the matching protocol. |
+| PLC current input | [LDL-T 4–20 mA analog laser distance sensor](https://lasersensor.net/en/product/analog-output-laser-distance-sensor-4-20ma/?utm_source=github&utm_medium=referral&utm_campaign=ldlt_integration) | Confirm the distances assigned to 4 mA and 20 mA, loop wiring and response time. |
+
+Start with the [LDL-T integration guide and Python examples](ldl-t/README.md) to estimate sampling rate and check PLC scaling. For bench setup, see the [serial interface guide](ldl-t/docs/serial.md) or the [4–20 mA commissioning guide](ldl-t/docs/analog.md).
+
 ## Laser Distance Sensor Technologies
 
 | Technology | Typical Applications |
