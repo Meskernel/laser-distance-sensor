@@ -19,13 +19,13 @@ Identify the module
 -------------------
 
 Record the full order code, hardware revision and firmware version.
-Compare the label with the `TS1224 family datasheet <https://lasersensor.net/wp-content/uploads/2025/04/Data-Sheet-TS1224.pdf>`__
-and obtain the matching connector drawing and UART protocol.
+Use the Technical Specifications table on the linked product page
+for the 2000 m variant. The listed values are manufacturer specifications.
 
-* The product page lists a 3 m minimum and specifies 70% reflectivity
-  for the 2000 m range. The family PDF lists a 5 m minimum and a
-  reflectivity of 1.0 at 3 klux. Establish the applicable limits for
-  the actual unit with a reference target.
+* Range at 70% reflectivity is 3 to 2000 m, with a 3 m blind zone.
+* The listed absolute accuracy is ±1 m and the resolution is 0.1 m.
+* The maximum single measurement time is approximately one second.
+  Measure continuous output timing separately.
 * Confirm supply limits, logic levels, connector orientation and current
   demand before wiring. Record a known-good exchange using the vendor
   test utility. Include a valid reading, a no-return response and units.
@@ -45,11 +45,10 @@ Native MAVLink output from the TS1224 has not been established.
   65535 cm (655.35 m). A 2000 m reading would require 200000 cm.
   Never wrap, clip or relabel such a reading as valid. Test how the
   bridge flags unsupported distances and how the receiver handles them.
-* **Timing.** The family PDF lists 1 to 3 Hz under specified conditions.
-  The reviewed `MAVLink backend header <https://github.com/ArduPilot/ardupilot/blob/1f8b59ae9aeab615c82e8e3aeec49f348ceced1b/libraries/AP_RangeFinder/AP_RangeFinder_MAVLink.h>`__
-  defines a 500 ms timeout. At 1 Hz, fresh readings are nominally
-  1000 ms apart. At 2 Hz there is no margin for delay. At 3 Hz a
-  single missed update can extend the gap to about 667 ms.
+* **Timing.** The reviewed `MAVLink backend header <https://github.com/ArduPilot/ardupilot/blob/1f8b59ae9aeab615c82e8e3aeec49f348ceced1b/libraries/AP_RangeFinder/AP_RangeFinder_MAVLink.h>`__
+  defines a 500 ms timeout. If valid readings arrive one second
+  apart, the timeout can expire before the next reading. The single-shot
+  timing specification does not establish the continuous update rate.
   Verify the target firmware and measure actual intervals. Do not
   replay old samples to conceal missing measurements.
 
